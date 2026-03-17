@@ -1,23 +1,32 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-.benv/
+# Data files
+*.csv
+data/*.csv
 
-# Jupyter Notebook
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
-*.ipynb_checkpoints
+notebooks/.ipynb_checkpoints/
 
-# IDE
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Sistema operacional
+# OS files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
