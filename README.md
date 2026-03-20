@@ -302,7 +302,6 @@ Total   | US$ 23.5 billion  | 5-year period
 ## 👤 Author
 
 **Luiz Milaré**  
-Luiz Milaré
 Business Intelligence & Data Analyst
 
 Data professional focused on transforming complex datasets into strategic insights. Experienced in revenue analysis, performance metrics, and behavioral pattern detection.
